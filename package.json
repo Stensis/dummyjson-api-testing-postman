@@ -4,12 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:api": "newman run collections/DummyJSON-Ecommerce-API.postman_collection.json -e environments/DummyJSON-Environment.postman_environment.json",
-    "test:api:report": "newman run collections/DummyJSON-Ecommerce-API.postman_collection.json -e environments/DummyJSON-Environment.postman_environment.json -r cli,htmlextra --reporter-htmlextra-export reports/newman-report.html"
+    "test:api": "newman run \"collections/Demo.postman_collection.json\" -e environments/MyEnv1.postman_environment.json",
+    "test:api:report": "newman run \"collections/Demo.postman_collection.json\" -e environments/MyEnv1.postman_environment.json -r cli,htmlextra --reporter-htmlextra-export reports/newman-report.html"
   },
   "devDependencies": {
-    "newman": "^6.0.0",
-    "newman-reporter-htmlextra": "^1.23.0"
+    "newman": "^6.2.2",
+    "newman-reporter-htmlextra": "^1.23.1"
   },
   "keywords": [],
   "author": "",
