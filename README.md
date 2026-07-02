@@ -2,6 +2,12 @@
 
 This project contains API tests for the DummyJSON ecommerce API using Postman and Newman.
 
+## Test Report Screenshot
+
+Below is a screenshot of the Newman HTML test report generated after running the API tests.
+
+![Newman HTML Report](screenshots/newman-report.png)
+
 ## Project Goal
 
 The goal of this project is to demonstrate API testing skills including:
@@ -44,6 +50,7 @@ The tests validate:
 - Product IDs exist in cart responses
 - Invalid requests return error messages
 
+
 ## How to Run Tests
 
 Install dependencies:
@@ -51,11 +58,16 @@ Install dependencies:
 ```bash
 npm install
 ```
+
 Run API tests:
 ```bash
 npm run test:api
 ```
 Run API tests and generate HTML report:
 ```bash
-Run API tests and generate HTML report:
+npm run test:api:report
+```
+The generated HTML report will be available at:
+```
+reports/newman-report.html
 ```
